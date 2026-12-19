@@ -71,11 +71,11 @@ if st.button("push"):
         st.write("Answer:",user_question(user_input))
 
 # add background color
-st.markdown("""
-<style>
-.stApp {
-    background-color: #FFFFFF;
-    color: white;
-}
-</style>
-""", unsafe_allow_html=True)
+# st.markdown("""
+# <style>
+# .stApp {
+#     background-color: #FFFFFF;
+#     color: white;
+# }
+# </style>
+# """, unsafe_allow_html=True)
