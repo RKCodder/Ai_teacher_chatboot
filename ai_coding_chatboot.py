@@ -74,7 +74,7 @@ if st.button("push"):
 st.markdown("""
 <style>
 .stApp {
-    background-color: #13ECDA;
+    background-color: #FFFFFF;
     color: white;
 }
 </style>
